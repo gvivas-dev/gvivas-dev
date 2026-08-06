@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Gonzalo Vivas 👋
 
-<!--
-**gvivas-dev/gvivas-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de la **Tecnicatura en Desarrollo de Software** (Universidad Nacional de Pilar, 2° año), en Pilar, Buenos Aires.
 
-Here are some ideas to get you started:
+Trabajo en el área logística y administrativa de Technal (Hydro Extrusion), donde uso sistemas de gestión ERP/MRP a diario. Ese contacto con los sistemas me llevó al desarrollo de software, y hoy estoy construyendo mi camino hacia el área de IT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué estoy trabajando
+
+- Aprendiendo **Python** y desarrollo web (HTML, CSS, JavaScript)
+- Armando mi **portfolio personal**, que va a ser mi primer proyecto publicado acá
+- Buscando mi primera oportunidad en **soporte técnico / IT**
+
+## Tecnologías y herramientas
+
+**Lenguajes:** Python · HTML · SQL  
+**Herramientas:** Git · VS Code · Excel (avanzado) · AutoCAD  
+**Sistemas de gestión:** Tango Gestión · Capataz (ERP/MRP)
+
+## Contacto
+
+- LinkedIn: [linkedin.com/in/gonzalovivas](https://linkedin.com/in/gonzalovivas)
+- Email: gonzalolautaro22@gmail.com
